@@ -88,19 +88,24 @@ const technologies = [
 
 const experiences = [
   {
-    title: "IT Support Intern",
-    company_name: "Maroc Telecom",
-    date: "Aug 2023 - Nov 2023",
-    icon: FaServer,
+    title: "Artificial Intelligence Intern",
+    company_name: "Glynac AI",
+    date: "Jan 2027 - Present",
+    icon: FaMicrochip,
     iconBg: "#ffffff",
-    logo: "/company-maroc-telecom.png",
-    image:
-      "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=80",
-    skills: ["IT Support", "Troubleshooting", "Documentation"],
+    logo: "/company-glynac.png",
+    skills: [
+      "Python",
+      "Artificial Intelligence",
+      "LLMs",
+      "Data Preparation",
+      "Model Evaluation"
+    ],
     points: [
-      "Diagnosed and resolved Level 1 and Level 2 incidents on internal IT systems using a structured troubleshooting process.",
-      "Authored technical documentation aligned with internal quality standards.",
-      "Trained end users on internal tools and supported national deployment projects.",
+      "Contributing to practical AI engineering tasks and technical implementation.",
+      "Working with Python-based workflows for data preparation and AI application development.",
+      "Exploring and evaluating AI models, tools, and automation workflows.",
+      "Documenting technical experiments, implementation progress, and findings."
     ],
   },
   {

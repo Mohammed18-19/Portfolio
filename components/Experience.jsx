@@ -65,10 +65,7 @@ const ExperienceCard = ({ experience }) => {
               src={experience.logo}
               alt={`${experience.company_name} logo`}
               className="w-[78%] h-[78%] object-contain p-1"
-              style={{
-                filter:
-                  "grayscale(1) brightness(0) saturate(100%) invert(18%) sepia(98%) saturate(5500%) hue-rotate(350deg) brightness(95%) contrast(105%)",
-              }}
+              
             />
           ) : (
             <FaMicrochip
@@ -87,8 +84,8 @@ const ExperienceCard = ({ experience }) => {
           <div className="px-6 py-6 md:px-7 md:py-7 flex flex-col justify-center">
             <div className="flex flex-wrap items-center gap-3 mb-3">
               <span className="px-3 py-1 rounded-full bg-[#915eff]/20 border border-[#915eff]/40 text-[#bca7ff] text-[11px] font-bold uppercase tracking-wider">
-                {experience.company_name === "Maroc Telecom"
-                  ? "IT SUPPORT"
+                {experience.company_name === "Glynac AI"
+                  ? "ARTIFICIAL INTELLIGENCE"
                   : "OPEN SOURCE"}
               </span>
             </div>
